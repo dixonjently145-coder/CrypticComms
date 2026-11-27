@@ -24,5 +24,4 @@ python Steganography.py
 Output images are saved as **PNG** (lossless) - JPEG compression would destroy the hidden bits.
 
 ## Sample files
-`sample_files/` contains a test image and two WAV files.
-
+`image.jpeg`, `audio.wav` and `song.wav` are included so you can test it straight away, e.g. hide a message in `image.jpeg` or `audio.wav`.
