@@ -26,5 +26,3 @@ Output images are saved as **PNG** (lossless) - JPEG compression would destroy t
 ## Sample files
 `sample_files/` contains a test image and two WAV files.
 
-## Credits
-Original code by [Sam Shibu](https://github.com/SamShibu056/CrypticComms), shared with permission.
